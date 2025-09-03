@@ -1,0 +1,15 @@
+com\hnr\ez_farms_spring\model\Discount.class
+com\hnr\ez_farms_spring\model\Feedback.class
+com\hnr\ez_farms_spring\model\Payment.class
+com\hnr\ez_farms_spring\model\Inventory.class
+com\hnr\ez_farms_spring\model\Items.class
+com\hnr\ez_farms_spring\model\Farmer.class
+com\hnr\ez_farms_spring\model\DashboardModel.class
+com\hnr\ez_farms_spring\repository\EzFarmsRepositoryImpl.class
+com\hnr\ez_farms_spring\EzFarmsSpringApplication.class
+com\hnr\ez_farms_spring\controller\JdbcController.class
+com\hnr\ez_farms_spring\model\Orders.class
+com\hnr\ez_farms_spring\controller\TestingController.class
+com\hnr\ez_farms_spring\model\LoginViewModel.class
+com\hnr\ez_farms_spring\model\Buyer.class
+com\hnr\ez_farms_spring\repository\JdbcRepository.class
